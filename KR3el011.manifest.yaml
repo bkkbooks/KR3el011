@@ -1,0 +1,207 @@
+canonical_identifier: bkk:krp/KR3el011/v1
+canonical_location: https://kanripo.org/bkk/KR3el011/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 傷科彙纂
+  identifiers:
+    krp: KR3el011
+  tags:
+    kr-categories: KR3el
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3el011.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3el011_000.yaml, hash: 'sha256:578d372b057d066289babacb7e6463345505924e56426ed19f8b3d6e507ca487'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3el011_000.markers.yaml, hash: 'sha256:113ea221cd157dc39e23453d349f2d12086a091a8c1622f19443a57ad3ecd89e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 1347
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3.h1s1
+    span:
+    - body
+    - 1347
+    - 29665
+  label: 正文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d84
+    span:
+    - body
+    - 2292
+    - 2640
+  label: 經義
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d85
+    span:
+    - body
+    - 2640
+    - 3685
+  label: 脈要
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d86
+    span:
+    - body
+    - 3685
+    - 5051
+  label: 針灸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d87
+    span:
+    - body
+    - 5051
+    - 5433
+  label: 歌訣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d88
+    span:
+    - body
+    - 5433
+    - 5835
+  label: 手法總論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d89
+    span:
+    - body
+    - 5835
+    - 6598
+  label: 摸法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d90
+    span:
+    - body
+    - 6598
+    - 8856
+  label: 器具總論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d91
+    span:
+    - body
+    - 8856
+    - 9308
+  label: 接骨歌訣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d92
+    span:
+    - body
+    - 9308
+    - 10080
+  label: 上髎歌訣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d93
+    span:
+    - body
+    - 10080
+    - 10252
+  label: 方法總論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d94
+    span:
+    - body
+    - 10252
+    - 10534
+  label: 內證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d95
+    span:
+    - body
+    - 10534
+    - 18580
+  label: 出血
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d96
+    span:
+    - body
+    - 18580
+    - 19229
+  label: 論攻利
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d97
+    span:
+    - body
+    - 19229
+    - 20139
+  label: 辨生死
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d98
+    span:
+    - body
+    - 20139
+    - 24163
+  label: 用藥總論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el011_jc_000-d3d99
+    span:
+    - body
+    - 24163
+    - 29665
+  label: 損傷總論
+  type: section
+  level: 2
+hash: sha256:0f4dbb6232ce54b4ef6044af865a4de183bd8062d865c30a8db64b9fe0ae1eee
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
