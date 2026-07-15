@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3el011/v1
 canonical_location: https://kanripo.org/bkk/KR3el011/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 傷科彙纂
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3el011_000.yaml, hash: 'sha256:d2357343cf91393efef6229b0a2b6eb212c314647d5a58d6493784173a87f003'}
+  - {seq: 0, filename: KR3el011_000.yaml, hash: 'sha256:cd7181ce236c1ccf5a8d1a65d64415184042d257a7acad0bc007524d3445677b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3el011_000.markers.yaml, hash: 'sha256:ec57f5575586d50bd993a1ee19d2c1d2615dd11e0b7a0247542153afcb236056'}
+  - {seq: 0, role: markers, filename: assets/KR3el011_000.markers.yaml, hash: 'sha256:be740ad2f3fc887bfdbfb9452f2ee42da1743e57cf901cd731ffb289b62231e6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -201,4 +201,7 @@ table_of_contents:
   label: 損傷總論
   type: section
   level: 2
-hash: sha256:ab0c611956be247136a64ffcb36d407ce13566ecb7b180a110a937c971997f3f
+hash: sha256:ec291ff8d11bb09188bf3c25b90ff8026e612786ffb8f45a3f52e816e07e919b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
