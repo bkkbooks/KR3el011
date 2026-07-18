@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3el011_000.yaml, hash: 'sha256:cd7181ce236c1ccf5a8d1a65d64415184042d257a7acad0bc007524d3445677b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3el011_000.markers.yaml, hash: 'sha256:be740ad2f3fc887bfdbfb9452f2ee42da1743e57cf901cd731ffb289b62231e6'}
+  - {seq: 0, role: markers, filename: assets/KR3el011_000.markers.yaml, hash: 'sha256:35f1b435281c101af23bbdb69bad59f4dd3bc4db8ed92ebd9b62e4fb445f679c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -201,7 +201,7 @@ table_of_contents:
   label: 損傷總論
   type: section
   level: 2
-hash: sha256:ec291ff8d11bb09188bf3c25b90ff8026e612786ffb8f45a3f52e816e07e919b
+hash: sha256:ff1dd8d022f72de8261da14df43fac6665f4847dd1205136a449879c10b8fa6d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
